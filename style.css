@@ -1,0 +1,39 @@
+#inson{
+  margin: 0;  
+  padding: 0;
+}
+
+.h1-title{
+    color: black;
+    text-align: center;
+}
+
+.xizmat-qutisi{
+    display: inline-block;
+    text-align: center;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+
+.containier{
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.div-bola{
+    width: 500px;
+    display: inline-block;
+    text-align: center;
+    padding-top: 20px;
+    margin-left: 20px;
+}
+
+
+.xizmat-1{
+    text-align: center;
+    display: inline-block;
+    padding-top: 20px;
+    margin-left: 20px;
+    width: 600px;
+}
